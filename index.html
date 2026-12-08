@@ -7,7 +7,8 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f2f5f7;color:#1c2b33;line-height:1.5}
-header{background:#1c2b33;color:#fff;text-align:center;padding:28px 16px}
+header{background:#1c2b33;color:#fff;text-align:center;padding:24px 16px 28px}
+header .who{text-align:left;font-weight:bold;margin:0 auto 14px;max-width:1000px;line-height:1.6}
 header h1{margin:0 0 6px;font-size:34px}
 header p{margin:0;color:#cfd9de}
 nav{background:#fff;border-bottom:2px solid #dde4e8;text-align:center;padding:10px;position:sticky;top:0}
@@ -15,8 +16,9 @@ nav a{display:inline-block;margin:4px 8px;color:#1c2b33;font-weight:bold;text-de
 nav a:hover{text-decoration:underline}
 main{max-width:1000px;margin:0 auto;padding:0 16px 40px}
 h2{margin:36px 0 12px;font-size:26px;border-bottom:4px solid #1c2b33;padding-bottom:4px}
+h2.sub{font-size:20px;border-bottom:2px solid #cfd9de;margin:26px 0 10px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:14px}
+.one{margin-bottom:14px}
 .box{background:#fff;border:1px solid #cfd9de;border-radius:8px;padding:14px 16px}
 .box h3{margin:0 0 8px;font-size:18px}
 .box ul{margin:0;padding-left:20px}
@@ -36,297 +38,307 @@ th,td{border:1px solid #cfd9de;padding:8px 10px;text-align:left;vertical-align:t
 th{background:#1c2b33;color:#fff}
 th.t{background:#c0501f}
 th.b{background:#1f6a99}
-td:first-child{font-weight:bold;background:#f7f9fa}
-.scroll{overflow-x:auto}
-footer{text-align:center;padding:20px;color:#5a6b74;font-size:14px}
-@media(max-width:760px){.grid,.grid3{grid-template-columns:1fr}h2{font-size:23px}}
+td:first-child{font-weight:bold;background:#f7f9fa;width:20%}
+.scroll{overflow-x:auto;margin-bottom:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}h2{font-size:23px}}
 </style>
 </head>
 <body>
 
 <header>
+  <div class="who">
+    <div>Name: Agastya Kapadia</div>
+    <div>Class: 8C</div>
+  </div>
   <h1>Tennis vs Badminton</h1>
   <p>Net Games Comparative Study | MYP Year 3 (Grade 8) Physical and Health Education | Criterion A</p>
 </header>
 
 <nav>
   <a href="#rules">1. Rules and scoring</a>
-  <a href="#skills">2. Skills</a>
-  <a href="#fitness">3. Fitness</a>
+  <a href="#skills">2. Skills and technique</a>
+  <a href="#fitness">3. Fitness components</a>
   <a href="#space">4. Space and teamwork</a>
 </nav>
 
 <main>
 
-<!-- ============ 1. RULES ============ -->
+<!-- ================= 1. RULES AND SCORING ================= -->
 <h2 id="rules">1. Rules and scoring</h2>
 
 <div class="grid">
   <div class="box tennis">
-    <h3>Tennis: 3 key rules</h3>
+    <h3>Important tennis rules</h3>
     <ul>
-      <li><b>Serve:</b> from behind the baseline, diagonally into the service box. 2 tries. Two faults in a row is a double fault.</li>
-      <li><b>One bounce:</b> the ball can bounce once. A second bounce loses the point.</li>
-      <li><b>Boundaries:</b> a ball on the line is in. Out, or into the net, loses the point.</li>
+      <li><b>Serve</b> – must serve over the net at an angle into the service box. There are 2 attempts allowed and two consecutive faults amount to a double fault.</li>
+      <li><b>One bounce</b> – the ball may touch the ground once. If it bounces a further time then you miss the point.</li>
+      <li><b>Boundary</b> – if the ball lands on the line then it is in. If it is out of play, or into the net, then you miss the point.</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Badminton: 3 key rules</h3>
+    <h3>Important badminton rules</h3>
     <ul>
-      <li><b>Serve:</b> underarm, diagonal, shuttle below waist height (1.15 m). 1 try only.</li>
-      <li><b>No bounce:</b> hit the shuttle before it lands. You cannot hit it twice in a row.</li>
-      <li><b>Boundaries:</b> a shuttle on the line is in. Out, or into the net, loses the point.</li>
+      <li><b>Serve</b> – underarm, angled serve. Shuttle must also be below the waist (1.15m). Only 1 attempt is allowed.</li>
+      <li><b>No bounce</b> – the shuttle must be struck before it hits the ground. Also, you are not able to hit the shuttle 2 times consecutively.</li>
+      <li><b>Boundary</b> – if shuttle is on the line then it is in. If it is out of play, or in the net, then you miss the point.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box tennis">
-    <h3>Tennis: how a point is scored</h3>
+    <h3>Tennis scoring</h3>
     <ul>
-      <li>Points: Love (0), 15, 30, 40, game</li>
-      <li>At 40 all (deuce), win 2 points in a row</li>
-      <li>First to 6 games (by 2) wins a set</li>
-      <li>Tiebreak at 6 games all</li>
-      <li>Best of 3 sets wins the match</li>
+      <li>Love (0), 15, 30 and 40. Then ‘game’.</li>
+      <li>After 40 all (also known as deuce), you must score 2 consecutive points to win.</li>
+      <li>Win a set by being first to 6 games (must also win by 2).</li>
+      <li>A tie-break is played when both sides have 6 games.</li>
+      <li>The match is won by the first to win 2 sets (best of 3).</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Badminton: how a point is scored</h3>
+    <h3>Badminton scoring</h3>
     <ul>
-      <li>Rally point: every rally gives a point, whoever served</li>
-      <li>First to 21 wins the game, by 2 points</li>
-      <li>At 29 all, the next point wins (max 30)</li>
-      <li>Best of 3 games wins the match</li>
+      <li>Rally point – each rally results in a point regardless of who served.</li>
+      <li>To win a game, you must score 21 points first (must also win by 2 points).</li>
+      <li>When at 29 all, the following point won will win the game (points cannot go above 30).</li>
+      <li>The match is won by the first to win 2 games (best of 3).</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box same">
-    <h3>Similarities</h3>
+    <h3>Common features</h3>
     <ul>
-      <li>Both serve diagonally over a net</li>
-      <li>Both count a line as in</li>
-      <li>Both need a 2-point lead at close scores (deuce, 20 all)</li>
+      <li>Served at an angle over a net</li>
+      <li>Both recognise a boundary on the line as ‘in’</li>
+      <li>Both require a player to have a 2 point advantage for deciding games (deuce) and for tight scores (20 all).</li>
     </ul>
   </div>
   <div class="box diff">
-    <h3>Differences (and why)</h3>
+    <h3>Contrasting features (and reasons)</h3>
     <ul>
-      <li><b>Bounce vs no bounce:</b> a tennis ball is heavy and bouncy. A shuttle is about 5 g and slows quickly, so it must be hit in the air.</li>
-      <li><b>2 serves vs 1:</b> the low badminton serve stops the server starting with a big attack.</li>
-      <li><b>Scoring:</b> tennis builds points into games and sets. Badminton counts every rally.</li>
+      <li><b>Bounce</b> – tennis balls are large and bouncy. However a shuttle is much lighter (around 5g) and decelerates rapidly therefore it has to be struck in the air.</li>
+      <li><b>Number of serves</b> – tennis allows 2 serve attempts, but badminton allows only 1. In badminton, the low serve means that players cannot begin with a strong attacking serve.</li>
+      <li><b>Scoring</b> – tennis groups points together in to games and then sets. Badminton awards points for each rally.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box solve">
-    <h3>Problem solving (tennis): rule to change for beginners</h3>
+    <h3>Tennis – problem and solution</h3>
     <ul>
-      <li><b>Current rule:</b> the ball can bounce only once</li>
-      <li><b>Change it to:</b> the ball can bounce twice</li>
-      <li><b>Why it helps:</b> beginners get more time to reach the ball, so rallies last longer</li>
+      <li><b>Rule:</b> Currently, the ball can only bounce once.</li>
+      <li><b>Proposed amendment:</b> Allow the ball to bounce twice.</li>
+      <li><b>Reason for amendment:</b> This enables novices more time to move to the ball and so extends rallies.</li>
     </ul>
   </div>
   <div class="box solve">
-    <h3>Problem solving (badminton): rule to change for beginners</h3>
+    <h3>Badminton – problem and solution</h3>
     <ul>
-      <li><b>Current rule:</b> only 1 try at the serve</li>
-      <li><b>Change it to:</b> 2 tries at the serve, like tennis</li>
-      <li><b>Why it helps:</b> the low serve is hard at first, so a second try keeps rallies going</li>
+      <li><b>Rule:</b> Currently there is only 1 serve attempt allowed.</li>
+      <li><b>Proposed amendment:</b> Allow 2 serve attempts (as in tennis).</li>
+      <li><b>Reason for amendment:</b> As the badminton serve is difficult to execute initially, allowing a further serve attempt maintains rallies.</li>
     </ul>
   </div>
 </div>
 
-<!-- ============ 2. SKILLS ============ -->
+<!-- ================= 2. SKILLS AND TECHNIQUE ================= -->
 <h2 id="skills">2. Skills and technique</h2>
-<p>Skills compared: the <b>tennis serve</b> and the <b>badminton smash</b>.</p>
 
+<div class="box one">
+  <h3>Skills</h3>
+  <ul><li>Tennis serve and badminton smash.</li></ul>
+</div>
+
+<h2 class="sub">When and why</h2>
 <div class="grid">
   <div class="box tennis">
-    <h3>Tennis serve: when and why</h3>
+    <h3>Tennis</h3>
     <ul>
-      <li>Starts every point</li>
-      <li>You choose the timing</li>
-      <li>Used to hit fast and aim at the corners of the service box</li>
+      <li>The beginning of points.</li>
+      <li>Player chooses the time they play the shot.</li>
+      <li>Used to be played quickly with shots to corners of service box.</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Badminton smash: when and why</h3>
+    <h3>Badminton</h3>
     <ul>
-      <li>Main attacking shot</li>
-      <li>Used when the opponent hits a high, short shuttle</li>
-      <li>Hit hard and steeply down to win the rally</li>
+      <li>Primary offensive shot.</li>
+      <li>Played when an opponent plays a high and short shuttle.</li>
+      <li>Shot quickly and with a sharp downward angle so as to gain the rally.</li>
     </ul>
   </div>
 </div>
 
+<h2 class="sub">Technique: tennis serve and badminton smash</h2>
 <div class="scroll">
 <table>
   <tr><th>Technique</th><th class="t">Tennis serve</th><th class="b">Badminton smash</th></tr>
-  <tr><td>Grip</td><td>Continental (hammer) grip</td><td>Forehand (handshake) grip, squeeze at contact</td></tr>
-  <tr><td>Stance</td><td>Sideways, feet shoulder-width apart, behind the baseline</td><td>Sideways, racket-side foot back, other arm up</td></tr>
-  <tr><td>Footwork</td><td>Bend knees, push up with legs. No foot fault.</td><td>Chasse (side-step) behind the shuttle, push off, land on the other foot</td></tr>
-  <tr><td>Contact point</td><td>Highest point, arm fully stretched, slightly in front</td><td>High and in front of the shoulder, arm stretched</td></tr>
-  <tr><td>Follow-through</td><td>Racket finishes across the body to the opposite hip</td><td>Racket goes down across the body, then recover to the centre</td></tr>
+  <tr><td>Grip</td><td>Continental/hammer grip</td><td>Forehand/handshake grip with a “squeezing” action at point of contact.</td></tr>
+  <tr><td>Stance</td><td>Side-on – shoulder-width apart. Player is behind the baseline.</td><td>Side-on – racket foot furthest back. Other arm is raised.</td></tr>
+  <tr><td>Footwork</td><td>Bend legs. Use leg muscles to propel self. No foot faults.</td><td>Step (chasse) side-on to behind shuttle. Propel self. Land on opposite foot.</td></tr>
+  <tr><td>Point of contact</td><td>Highest point. Arm is fully extended. Slightly in front.</td><td>High and in front of the shoulder. Arm extended.</td></tr>
+  <tr><td>Follow through</td><td>Racket finishes across the body to the opposite hip.</td><td>Racket crosses body downwards then returns to centre.</td></tr>
 </table>
 </div>
-<br>
 
 <div class="grid">
   <div class="box same">
     <h3>Similarities</h3>
     <ul>
-      <li>Both are overhead shots</li>
-      <li>Both hit at full reach</li>
-      <li>Power comes from legs, body turn, then arm</li>
+      <li>Both involve overhead strokes.</li>
+      <li>Both are played to full arm extension.</li>
+      <li>Force generated by players’ legs and rotation of body and then their arms.</li>
     </ul>
   </div>
   <div class="box diff">
-    <h3>Differences: power vs control</h3>
+    <h3>Power and control</h3>
     <ul>
-      <li>Serve: you toss the ball, so timing is yours. Smash: you must chase the shuttle.</li>
-      <li>Tennis racket is heavy (about 300 g): power from legs and body. Badminton racket is light (under 100 g): power from forearm and wrist.</li>
-      <li>Serve can trade speed for spin (control). Smash is power first, control comes from the angle.</li>
+      <li>For servers, players can control time of shot. However, for smashes, players must run to intercept shuttle.</li>
+      <li>Tennis rackets are heavy (approx 300g), so again, force is generated by the legs and body. Badminton rackets however are light (&lt; 100g), so force is obtained from the forearm and wrist.</li>
+      <li>Although servers can control shots and generate spin by adjusting the speed of the shot, the main feature of smashes is power. Control comes from the angle.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box solve">
-    <h3>Problem solving: tennis serve goes in the net or out</h3>
+    <h3>Troubleshooting – tennis serving</h3>
     <ul>
-      <li><b>Net:</b> toss higher and in front, hit at full stretch</li>
-      <li><b>Out:</b> slow the swing a little, add spin, aim at the middle of the box</li>
+      <li><b>Net</b> – raise and increase forward position of the ball. Play to full arm extension.</li>
+      <li><b>Out</b> – reduce speed of swing and introduce spin. Shot should target centre of service box.</li>
     </ul>
   </div>
   <div class="box solve">
-    <h3>Problem solving: badminton smash goes in the net or out</h3>
+    <h3>Troubleshooting – badminton smashing</h3>
     <ul>
-      <li><b>Net:</b> get behind the shuttle, hit higher and in front</li>
-      <li><b>Out:</b> hit a bit earlier, keep the racket face angled down</li>
+      <li><b>Net</b> – move behind shuttle. Raise and increase forward position of shuttle and strike it.</li>
+      <li><b>Out</b> – slightly pre-emptive contact. Maintain downward angle of racket face.</li>
     </ul>
   </div>
 </div>
 
-<!-- ============ 3. FITNESS ============ -->
+<!-- ================= 3. FITNESS COMPONENTS ================= -->
 <h2 id="fitness">3. Fitness components</h2>
 
 <div class="grid">
   <div class="box tennis">
-    <h3>Tennis: 2 components</h3>
+    <h3>Tennis – 2 components</h3>
     <ul>
-      <li><b>Cardiovascular endurance:</b> your heart and lungs keep working. Used in play to keep running through a long match.</li>
-      <li><b>Power:</b> strength with speed. Used in play for hard serves and groundstrokes.</li>
-      <li><b>Most important:</b> cardiovascular endurance, because power and technique fade when you are tired</li>
+      <li><b>Cardiorespiratory</b> – the heart and lungs continue to function. This is used for sustaining movement throughout a tennis match.</li>
+      <li><b>Power</b> – a combination of strength and speed. Used for powerful serves and groundstrokes.</li>
+      <li><b>Importance</b> – cardiorespiratory as power and skill are lost with fatigue.</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Badminton: 2 components</h3>
+    <h3>Badminton – 2 components</h3>
     <ul>
-      <li><b>Agility:</b> changing direction fast. Used in play to reach every corner of the court.</li>
-      <li><b>Muscular endurance:</b> muscles keep working without tiring. Used in play for repeated lunges, jumps and overhead shots.</li>
-      <li><b>Most important:</b> agility, because the shuttle is fast and gives you very little time</li>
+      <li><b>Agility</b> – the ability to quickly change direction. Allows you to move around the court and cover all areas.</li>
+      <li><b>Muscular endurance</b> – muscles continue to function and don’t become fatigued. This is utilised in badminton for continuous lunging, jumping and overhead hitting.</li>
+      <li><b>Importance</b> – agility as the shuttle moves at high speed and therefore there is limited time to react.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box same">
-    <h3>Similarities</h3>
+    <h3>Commonalities</h3>
     <ul>
-      <li>Both need strong, fast legs</li>
-      <li>Both use endurance and agility</li>
+      <li>Good legs – fast and strong</li>
+      <li>Endurance and agility are both used</li>
     </ul>
   </div>
   <div class="box diff">
-    <h3>Differences (and why)</h3>
+    <h3>Contrasting points (and reasons for this)</h3>
     <ul>
-      <li>Tennis: big court and long matches, so endurance matters most</li>
-      <li>Badminton: short, fast rallies and quick restarts, so agility matters most</li>
+      <li><b>Tennis</b> – The court is large and matches can be lengthy, so therefore there is a large emphasis on having good endurance.</li>
+      <li><b>Badminton</b> – Quick, short exchanges and rapid recovery means that good agility is most important.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box solve">
-    <h3>Train weakest: tennis (endurance)</h3>
+    <h3>Area for improvement – Tennis (endurance)</h3>
     <ul>
-      <li>Intervals 3 days a week: 30 s hard run, 30 s walk, x10</li>
-      <li>Add one 20 to 30 minute steady jog</li>
-      <li>Test: beep test each month</li>
+      <li>Carry out interval training, 3 days per week. Run hard for 30 seconds then walk for 30 seconds. Repeat this 10 times.</li>
+      <li>Plus, add in one session of continuous jogging for between 20-30 minutes.</li>
+      <li>Carry out the beep test monthly.</li>
     </ul>
   </div>
   <div class="box solve">
-    <h3>Train weakest: badminton (agility)</h3>
+    <h3>Area for improvement – Badminton (agility)</h3>
     <ul>
       <li>2 to 3 days a week: ladder and cone drills, shadow footwork to the corners</li>
       <li>15 s work, 45 s rest, x8</li>
-      <li>Test: T-test each month</li>
+      <li>Test – T-test monthly.</li>
     </ul>
   </div>
 </div>
 
-<!-- ============ 4. SPACE ============ -->
+<!-- ================= 4. SPACE AND TEAMWORK ================= -->
 <h2 id="space">4. Space and teamwork</h2>
 
+<h2 class="sub">Space</h2>
 <div class="grid">
   <div class="box tennis">
-    <h3>Using space in tennis</h3>
+    <h3>Tennis</h3>
     <ul>
       <li>Return to the middle behind the baseline after each shot</li>
-      <li>Hit crosscourt to be safe, down the line to surprise</li>
-      <li>Drop shot to pull the opponent in, then lob over them</li>
-      <li>Doubles: one player at the net, one at the back</li>
+      <li>Cross-court (safe) and down-the-line (surprise).</li>
+      <li>Use drop shot to entice opponent forwards, then lob over them.</li>
+      <li>For doubles – one person plays at the net, one in the back.</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Using space in badminton</h3>
+    <h3>Badminton</h3>
     <ul>
-      <li>Return to a base position in the middle</li>
-      <li>Clears to the back, drop shots to the front</li>
-      <li>Doubles: front and back to attack, side by side to defend</li>
-      <li>Aim for the gap between the two opponents</li>
+      <li>Return to central base position.</li>
+      <li>Play clears to the back and drop shots to the front.</li>
+      <li>For doubles – front and back to attack. Side-by-side to defend.</li>
+      <li>Attack the area between two opposing players.</li>
     </ul>
   </div>
 </div>
 
+<h2 class="sub">Communication</h2>
 <div class="grid">
   <div class="box tennis">
-    <h3>Communication in tennis doubles</h3>
+    <h3>Tennis</h3>
     <ul>
       <li>Calls: "mine", "yours", "switch", "out"</li>
-      <li>Hand signal behind the back before a serve</li>
-      <li><b>Why it matters:</b> partners know who takes each ball, so no point is lost to confusion</li>
+      <li>A hand gesture is also given behind the back prior to serving.</li>
+      <li>Why it matters: partners know who takes each ball, so no point is lost to confusion</li>
     </ul>
   </div>
   <div class="box badminton">
-    <h3>Communication in badminton doubles</h3>
+    <h3>Badminton</h3>
     <ul>
       <li>One loud word: "mine", "yours", "out"</li>
-      <li>Agree who covers the middle and when to change positions</li>
-      <li><b>Why it matters:</b> the shuttle is so fast that there is no time to decide after it is hit</li>
+      <li>Establish who will play the centre and when people will switch places.</li>
+      <li>Why? As the shuttle travels so quickly there is no opportunity to discuss things after it has been struck.</li>
     </ul>
   </div>
 </div>
 
 <div class="grid">
   <div class="box solve">
-    <h3>Problem solving: poor communication in tennis</h3>
+    <h3>Problem solving – bad communication (tennis)</h3>
     <ul>
-      <li>A lob goes over the net player</li>
+      <li>The ball is lobbed over the net player.</li>
       <li>Nobody calls "mine", so the ball lands between them or they collide</li>
       <li>The point is lost, and blame lowers confidence</li>
     </ul>
   </div>
   <div class="box solve">
-    <h3>Problem solving: poor communication in badminton</h3>
+    <h3>Problem solving – bad communication (badminton)</h3>
     <ul>
-      <li>A smash goes at the gap between partners</li>
+      <li>A smash is played at the section of court between team members.</li>
       <li>Both leave it, or both go for it</li>
-      <li>A missed switch leaves half the court open</li>
+      <li>If a switch is not made, then half the court remains vulnerable.</li>
     </ul>
   </div>
 </div>
@@ -336,22 +348,20 @@ footer{text-align:center;padding:20px;color:#5a6b74;font-size:14px}
     <h3>Similarities</h3>
     <ul>
       <li>Both aim at open space and gaps</li>
-      <li>Both return to a base position</li>
+      <li>Both return to a central base.</li>
       <li>Both need clear calls in doubles</li>
     </ul>
   </div>
   <div class="box diff">
-    <h3>Differences (and why)</h3>
+    <h3>Contrasts (and reasons)</h3>
     <ul>
-      <li>Each tennis pair covers about 130 m2. Each badminton pair covers about 41 m2.</li>
-      <li>The tennis ball is slower, so there is a little time to talk. The shuttle is faster, so calls must be instant.</li>
+      <li>Each tennis pair covers about 130 m². Each badminton pair covers about 41 m².</li>
+      <li>As the tennis ball does not travel as swiftly as the shuttle, there is a small window for discussion. However, as the shuttle is quicker, communication has to be immediate.</li>
     </ul>
   </div>
 </div>
 
 </main>
-
-<footer>Rules based on the ITF Rules of Tennis and the BWF Laws of Badminton.</footer>
 
 </body>
 </html>
